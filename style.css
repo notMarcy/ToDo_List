@@ -1,0 +1,206 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body,
+html {
+	height: 100%;
+	width: 100%;
+}
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(180deg, #fff1c8, rgb(248, 242, 255));
+}
+.container {
+	width: 700px;
+	height: 900px;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	border: 5px solid black;
+	border-radius: 2px;
+	gap: 20px;
+	background-color: rgb(200, 238, 255);
+}
+.addFuncs {
+	width: 100%;
+	background-color: black;
+	height: 50px;
+	display: flex;
+	align-items: center;
+}
+ul {
+	width: 100%;
+	height: 90%;
+	overflow-y: hidden;
+	border: 2px solid rgb(58, 58, 58);
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	overflow-y: auto;
+	background-color: rgb(255, 255, 255);
+}
+
+li {
+	width: 100%;
+	min-height: 150px;
+	height: auto;
+	display: flex;
+	padding: 10px;
+	justify-content: space-between;
+	position: relative;
+}
+
+li > div {
+	height: 100%;
+}
+.button {
+	width: 35px;
+	height: 35px;
+	cursor: pointer;
+}
+.textCont {
+	width: 75%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 10px;
+}
+.title {
+	font-size: 23px;
+	font-weight: bold;
+	border-bottom: 2px dashed black;
+	text-align: left;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+.title > input {
+	width: 100%;
+	height: 30px;
+	padding: 5px;
+	font-size: 20px;
+	font-weight: bold;
+}
+.description {
+	font-size: 18px;
+	text-align: left;
+	overflow-y: auto;
+	color: rgb(61, 61, 61);
+}
+.description > input {
+	width: 100%;
+	height: 35px;
+	padding: 5px;
+	font-size: 18px;
+}
+.date {
+	font-size: 16px;
+	font-weight: lighter;
+	text-align: center;
+	border-top: 1px solid grey;
+}
+.checkDone {
+	border: 1px solid black;
+	border-radius: 2px;
+}
+.done {
+	background-image: url('img/check.png');
+	background-repeat: no-repeat;
+	background-size: contain;
+}
+.edit {
+	background-image: url('img/settings.png');
+	background-repeat: no-repeat;
+	background-size: contain;
+}
+.delete {
+	background-image: url('img/cross.png');
+	background-repeat: no-repeat;
+	background-size: contain;
+}
+.save {
+	width: 100px;
+	height: 30px;
+	cursor: pointer;
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	background-color: rgb(79, 79, 79);
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.priority1 {
+	background: rgba(227, 63, 63, 0.56);
+}
+.priority2 {
+	background: rgba(227, 191, 63, 0.56);
+}
+.priority3 {
+	background: rgb(201, 201, 201);
+}
+.createToDo {
+	position: absolute;
+	width: 500px;
+	height: 400px;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-around;
+	box-shadow: 0 0 20px gray;
+	background-color: rgb(140, 201, 255);
+}
+.newTitle {
+	width: 80%;
+	padding: 10px;
+	font-size: 20px;
+}
+.newDescription {
+	width: 80%;
+	height: 200px;
+	padding: 5px;
+	overflow-y: auto;
+	font-size: 20px;
+}
+.addFuncs > div {
+	padding: 5px;
+	background-color: rgb(255, 255, 255);
+	width: 25%;
+	cursor: pointer;
+	border: 1px solid black;
+	transition: 0.2s;
+}
+.addFuncs > div:hover {
+	background-color: rgb(154, 180, 224);
+}
+.saveButton {
+	width: 200px;
+	font-size: 20px;
+	border: 2px solid black;
+	background-color: blue;
+	color: white;
+	padding: 10px;
+	cursor: pointer;
+}
+
+.pr {
+	width: 60%;
+	display: flex;
+	justify-content: space-around;
+	color: black;
+	font-size: 15px;
+}
+.pr > input {
+	color: black;
+	font-size: 15px;
+}
